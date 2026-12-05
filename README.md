@@ -1,5 +1,9 @@
 # news-image-20261205 — "Saturday 5 December 2026"
 
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/nycthyraxo-oss/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/nycthyraxo-oss/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
 A program that draws one editorial newspaper front page summing up
 Saturday 5 December 2026 in 27 sourced stories. Built for the make.fun
 bounty `news-image-20261205` ("Sum up 5 December's world news in one
@@ -122,3 +126,7 @@ toll, Kyiv Friday-night strikes — all 4 Dec or earlier).
   executed, the card text needs one word changed.
 - Scenes are original editorial vector art, not photos.
 - The map is a rough equirectangular sketch, not a precise coastline.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=275f2ky9&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
